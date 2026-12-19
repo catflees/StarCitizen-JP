@@ -1,9 +1,9 @@
 # Star Citizen 日本語化アップデーター
 
-**v1.2.0 · Windows 10 / 11（64ビット）向け・非公式・無料版**  
+**v1.2.1 · Windows 10 / 11（64ビット）向け・非公式**  
 Star Citizen の日本語化を新規導入・更新できます。配布情報の確認と適用はボタン操作時のみ行います。
 
-[**StarCitizenJP.exe をダウンロード**](https://raw.githubusercontent.com/catflees/StarCitizen-JP/main/StarCitizenJP.exe)
+[**StarCitizenJP.exe をダウンロード**](https://github.com/catflees/StarCitizen-JP/releases/latest/download/StarCitizenJP.exe)　·　[リリース一覧](https://github.com/catflees/StarCitizen-JP/releases)
 
 ## ゲーム版別の翻訳
 
@@ -25,22 +25,13 @@ Star Citizen の日本語化を新規導入・更新できます。配布情報�
 
 ゲーム起動中は適用できません。ゲームを終了後、もう一度ボタンを押してください。起動時や定期的な通信はありません。
 
-旧版をお使いの方はアプリを閉じて v1.2.0 に差し替えてください。v1.0.0 の定期チェックは廃止しました。
+旧版をお使いの方はアプリを閉じて v1.2.1 に差し替えてください。v1.0.0 の定期チェックは廃止しました。
 
 - 初回適用時に既存の翻訳と `user.cfg` をバックアップします。**元に戻す**で導入前の状態に復元できます。
-- 導入後に翻訳を手動変更した場合は再適用の前にご確認ください。追加表示のある翻訳を無料版で上書きすると、XP・BP の追加表示はなくなります。
+- 手動で導入・編集した翻訳を置き換える場合は、確認画面で続行するか選べます。
 - ゲームのバージョンが一致しない場合は対応版をお待ちください。異なる版の翻訳には切り替わりません。
 - 通信できない場合、選択した版に対応する同梱版があれば手動で適用できます。配布版の取得先はこのリポジトリです。EXE 自体は自動更新しません。
 - 本ツールはコード署名されていません。配布元と下記の SHA-256 を確認してください。
-
-## プラン
-
-| プラン | 料金 | 内容 |
-| --- | --- | --- |
-| 無料版 | 無料 | 日本語化・ボタンでの翻訳更新・バックアップと復元 |
-| 有料プラン（近日公開） | 月額200円（予定） | ミッションの XP 表示・Blueprint（BP）報酬情報の追加 |
-
-有料プランの申し込みと決済はまだ受け付けていません。
 
 ## 保存先と動作
 
@@ -53,10 +44,16 @@ Star Citizen の日本語化を新規導入・更新できます。配布情報�
 
 | ファイル | SHA-256 |
 | --- | --- |
-| StarCitizenJP.exe | `263be9ac9187f7226b54a511b1ed8e4b86bd20ed1c8d076e1d3613ba9e56fef4` |
+| StarCitizenJP.exe | `4ad7bccd542d32f73c1c7c5f794c285e811de9b29c1fb91f7e2b1dea0def8128` |
 | global.ini | fc89cd282f6c14665564313760d1ce7158465e39d471e1426099a6fbd143f39a |
 | global-ptu.ini | e88f11eb786dd67308498422f4dd945c7e49f21ecaec150ae3aeaf3b3d5bf36a |
 
 PowerShell でダウンロード先を開き、`Get-FileHash .\StarCitizenJP.exe -Algorithm SHA256` で確認できます。
 
-本プロジェクトは非公式のファンによる日本語化です。Cloud Imperium Games および Roberts Space Industries とは関係ありません。翻訳の参考にした [Star Citizen Japan Community Localization Team の日本語リソース](https://github.com/stdblue/StarCitizenJapaneseResources) のクレジットとライセンスは [NOTICE.txt](NOTICE.txt) に掲載しています。
+## ライセンスとクレジット
+
+アップデーターの自作プログラム部分には [MITライセンス](LICENSE) を適用します。著作権者は catflees です。ゲームの原文・翻訳データ・商標はこの許諾の対象外です。
+
+翻訳で参照した [Star Citizen Japan Community Localization Team の日本語リソース](https://github.com/stdblue/StarCitizenJapaneseResources) に関する著作権表示と利用許諾は [NOTICE.txt](NOTICE.txt) に掲載しています。
+
+本プロジェクトはファンによる非公式の日本語化です。Cloud Imperium Games および Roberts Space Industries とは関係ありません。
